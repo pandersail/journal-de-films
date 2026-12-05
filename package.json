@@ -2,7 +2,15 @@
   "name": "journal-de-films",
   "private": true,
   "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "migrer": "node scripts/migrer-depuis-netlify.mjs"
+  },
   "dependencies": {
     "@netlify/blobs": "11.1.7"
+  },
+  "devDependencies": {
+    "wrangler": "^4.171.0"
   }
 }

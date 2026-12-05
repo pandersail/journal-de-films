@@ -1,0 +1,16 @@
+{
+  // Configuration Cloudflare Workers du site Hors-champ.
+  // Le KV "JOURNAL" n'a pas d'id : Wrangler le crée tout seul au premier déploiement.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "journal-de-films",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  },
+  "kv_namespaces": [
+    { "binding": "JOURNAL" }
+  ],
+  "observability": { "enabled": true }
+}

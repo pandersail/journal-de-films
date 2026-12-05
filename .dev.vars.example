@@ -1,0 +1,3 @@
+# Copier ce fichier en .dev.vars pour le développement local (npx wrangler dev).
+# En ligne, le code se règle avec : npx wrangler secret put EDIT_KEY
+EDIT_KEY=un-code-de-test
